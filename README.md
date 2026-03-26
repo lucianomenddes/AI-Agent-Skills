@@ -1,4 +1,4 @@
-# 🤖 AI Agent Skills: Frontend Architect v19
+# 🤖 AI Agent Skills: Frontend Architect Reactjs v19
 
 This repository contains a collection of **Agent Skills** designed to extend the capabilities of AI assistants (such as GitHub Copilot, Claude Code, and ChatGPT) with cutting-edge architecture patterns, specifically focused on the **React 19** and **Next.js 15** ecosystem.
 
